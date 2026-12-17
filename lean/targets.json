@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-110621-8ED4-SmoothMatchingEndpointsEventuallyEqual",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7403f1cc015eef99871c7a2290767ee4547a5699b02959f97b84a3e2c2c2b799",
+      "source": {
+        "revision": "cf3eaf5469285930b135e701d06ee384310abd28",
+        "path": "README.md",
+        "sha256": "b50cb04fcd91600b12c7eb831cdbcdfac801c2ea3b7fe35d358cdc9d80f538d8",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), final sentence of the paragraph defining the smooth-number matching endpoint, specifically the alternative “for all sufficiently large n”.",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed this question in their 1980 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $f_0(n)=f(n)$ for every sufficiently large natural number $n$?",
+          "title": "Eventual equality of smooth and full matching endpoints",
+          "value": "This target asks whether, for every sufficiently large input, keeping only integers whose prime factors are at most the natural logarithm of the input preserves the minimum right endpoint needed for matching distinct multiples. The paper’s weaker question of equality for almost all inputs is outside this target."
+        },
+        "zh": {
+          "statement": "是否对所有充分大的自然数 $n$ 都有 $f_0(n)=f(n)$？",
+          "title": "光滑数匹配与完整匹配的最小右端点是否最终相等",
+          "value": "本目标询问，对每个充分大的输入，只保留素因子都至多为输入自然对数的整数，是否仍得到相同的互异倍数匹配最小右端点。原文中较弱的“对几乎所有输入相等”问句另有范围。"
+        }
+      }
+    }
+  }
 }
